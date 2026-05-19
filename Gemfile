@@ -26,7 +26,7 @@ gem "thruster", require: false
 
 gem "rack-cors"
 gem "connection_pool", "< 3"
-gem "sidekiq", "~> 7.3"
+gem "sidekiq", "~> 8.0"
 
 group :development, :test do
   gem "rspec-rails", "~> 8.0"
