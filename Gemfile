@@ -25,7 +25,7 @@ gem "kamal", require: false
 gem "thruster", require: false
 
 gem "rack-cors"
-gem "connection_pool", "< 3"
+gem "connection_pool", "< 4"
 gem "sidekiq", "~> 7.3"
 
 group :development, :test do
